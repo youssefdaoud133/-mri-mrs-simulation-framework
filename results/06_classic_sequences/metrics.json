@@ -1,0 +1,159 @@
+{
+  "contrast": {
+    "GRE PDw (FA 5, TR 15, TE 4)": {
+      "measured_ratio_to_wm": {
+        "csf": 1.3529237463781654,
+        "gm": 1.1002783771283913,
+        "wm": 1.0,
+        "fat": 1.3385271313543354
+      },
+      "theory_ratio_to_wm": {
+        "csf": 0.9241476035009684,
+        "gm": 1.043611556344488,
+        "wm": 1.0,
+        "fat": 1.4038459594242723
+      }
+    },
+    "GRE T1w (FA 30, TR 15, TE 4)": {
+      "measured_ratio_to_wm": {
+        "csf": 0.3501634022349302,
+        "gm": 0.7512366205989905,
+        "wm": 1.0,
+        "fat": 2.443771759064561
+      },
+      "theory_ratio_to_wm": {
+        "csf": 0.350398143716089,
+        "gm": 0.7512036180837377,
+        "wm": 1.0,
+        "fat": 2.4977625635732954
+      }
+    },
+    "GRE T2*w (FA 20, TR 60, TE 30)": {
+      "measured_ratio_to_wm": {
+        "csf": 0.7881683202899257,
+        "gm": 0.9558488940446277,
+        "wm": 1.0,
+        "fat": 1.519157826997208
+      },
+      "theory_ratio_to_wm": {
+        "csf": 0.9030204016964262,
+        "gm": 0.9560170919473612,
+        "wm": 1.0,
+        "fat": 1.5601833502156586
+      }
+    },
+    "SE T1w (TR 500, TE 15)": {
+      "measured_ratio_to_wm": {
+        "csf": 0.48070525994474494,
+        "gm": 0.8139707866285207,
+        "wm": 1.0,
+        "fat": 2.34224147665941
+      },
+      "theory_ratio_to_wm": {
+        "csf": 0.45213763091513803,
+        "gm": 0.8160670744854123,
+        "wm": 1.0,
+        "fat": 2.3428216604781644
+      }
+    },
+    "SE T2w (TR 4000, TE 100)": {
+      "measured_ratio_to_wm": {
+        "csf": 3.531608620609545,
+        "gm": 1.3634631230218095,
+        "wm": 1.0,
+        "fat": 2.505194535633038
+      },
+      "theory_ratio_to_wm": {
+        "csf": 3.5052861002279814,
+        "gm": 1.365789263768141,
+        "wm": 1.0,
+        "fat": 2.508652145725258
+      }
+    }
+  },
+  "epi": {
+    "ghost_to_signal_ratio": 0.3078655004501343,
+    "background_ratio_without_delay": 0.05237360671162605,
+    "echo_train_ms": 53.360000252723694
+  },
+  "hardware": {
+    "GRE": {
+      "as_designed": {
+        "readout_amplitude_violations": 0,
+        "trapezoid_time_violations": 0,
+        "max_readout_gradient_mT_per_m": 2.668931365710757,
+        "worst_trapezoid_time_ratio": 0.6199999705515816,
+        "events_off_gradient_raster": 0,
+        "adc_samples_off_raster": 0,
+        "total_duration_s": 1.8600000378210098,
+        "fov_m": 0.22,
+        "gmax_mT_per_m": 40.0,
+        "smax_T_per_m_per_s": 150.0
+      },
+      "rasterized_10us": {
+        "readout_amplitude_violations": 0,
+        "trapezoid_time_violations": 0,
+        "max_readout_gradient_mT_per_m": 2.668931365710757,
+        "worst_trapezoid_time_ratio": 0.6078431569462343,
+        "events_off_gradient_raster": 0,
+        "adc_samples_off_raster": 0,
+        "total_duration_s": 1.8624799845274538,
+        "fov_m": 0.22,
+        "gmax_mT_per_m": 40.0,
+        "smax_T_per_m_per_s": 150.0
+      }
+    },
+    "SE": {
+      "as_designed": {
+        "readout_amplitude_violations": 0,
+        "trapezoid_time_violations": 0,
+        "max_readout_gradient_mT_per_m": 2.668931365710757,
+        "worst_trapezoid_time_ratio": 0.3099999852757908,
+        "events_off_gradient_raster": 0,
+        "adc_samples_off_raster": 0,
+        "total_duration_s": 31.999999187886715,
+        "fov_m": 0.22,
+        "gmax_mT_per_m": 40.0,
+        "smax_T_per_m_per_s": 150.0
+      },
+      "rasterized_10us": {
+        "readout_amplitude_violations": 0,
+        "trapezoid_time_violations": 0,
+        "max_readout_gradient_mT_per_m": 2.668931365710757,
+        "worst_trapezoid_time_ratio": 0.3069306908730619,
+        "events_off_gradient_raster": 0,
+        "adc_samples_off_raster": 0,
+        "total_duration_s": 32.00063918530941,
+        "fov_m": 0.22,
+        "gmax_mT_per_m": 40.0,
+        "smax_T_per_m_per_s": 150.0
+      }
+    },
+    "EPI": {
+      "as_designed": {
+        "readout_amplitude_violations": 0,
+        "trapezoid_time_violations": 0,
+        "max_readout_gradient_mT_per_m": 10.675725462843028,
+        "worst_trapezoid_time_ratio": 0.6000000151572754,
+        "events_off_gradient_raster": 0,
+        "adc_samples_off_raster": 0,
+        "total_duration_s": 0.05335999885573983,
+        "fov_m": 0.22,
+        "gmax_mT_per_m": 40.0,
+        "smax_T_per_m_per_s": 150.0
+      },
+      "rasterized_10us": {
+        "readout_amplitude_violations": 0,
+        "trapezoid_time_violations": 0,
+        "max_readout_gradient_mT_per_m": 10.675725462843028,
+        "worst_trapezoid_time_ratio": 0.6000000151572754,
+        "events_off_gradient_raster": 0,
+        "adc_samples_off_raster": 0,
+        "total_duration_s": 0.05335999885573983,
+        "fov_m": 0.22,
+        "gmax_mT_per_m": 40.0,
+        "smax_T_per_m_per_s": 150.0
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "n": 32,
+  "iters": 1500,
+  "final_nrmse": 0.1545456200838089,
+  "best_nrmse": 0.04725904017686844,
+  "final_rel_sar": 0.4521740674972534,
+  "disc_generalisation_nrmse": 0.33873844146728516,
+  "initial_nrmse": 0.9625690579414368
+}

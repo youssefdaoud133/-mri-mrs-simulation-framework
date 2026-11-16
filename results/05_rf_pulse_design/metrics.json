@@ -1,0 +1,47 @@
+{
+  "Gaussian 2 ms": {
+    "gz_mT_per_m": 6.341380764732001,
+    "peak_b1_uT": 4.241057910109604,
+    "sar_proxy": 19.24709927757039,
+    "passband_ripple": 0.25280441327769737,
+    "stopband_max": 0.06637056410207917,
+    "fwhm_mm": 2.999999999999999
+  },
+  "sinc TBW 4 (Hamming) 2 ms": {
+    "gz_mT_per_m": 9.394638169973335,
+    "peak_b1_uT": 11.697424370680725,
+    "sar_proxy": 55.1090622768726,
+    "passband_ripple": 0.04260007739036314,
+    "stopband_max": 0.015389836454076664,
+    "fwhm_mm": 5.399999999999999
+  },
+  "sinc TBW 8 (Hamming) 2 ms": {
+    "gz_mT_per_m": 18.78927633994667,
+    "peak_b1_uT": 23.546218265628053,
+    "sar_proxy": 125.13296829201825,
+    "passband_ripple": 0.014297935134345845,
+    "stopband_max": 0.006372858908004924,
+    "fwhm_mm": 4.999999999999999
+  },
+  "hard 180 (1 ms)": {
+    "fraction_inverted_below_minus0p9": 0.022010707911957167,
+    "peak_b1_uT": 11.74329771246667,
+    "sar_proxy": 137.90504116362493
+  },
+  "sinc 180 (TBW 4, 4 ms)": {
+    "fraction_inverted_below_minus0p9": 0.02082093991671624,
+    "peak_b1_uT": 11.697501544393587,
+    "sar_proxy": 110.21811577083797
+  },
+  "adiabatic HS (10 ms)": {
+    "fraction_inverted_below_minus0p9": 0.3902439024390244,
+    "peak_b1_uT": 14.999995200001282,
+    "sar_proxy": 562.1227312640314
+  },
+  "2D spiral excitation": {
+    "duration_ms": 5.0,
+    "mean_flip_inside": 29.99973621097374,
+    "mean_flip_outside": 0.8927607896189529,
+    "peak_b1_uT": 7.336121853231393
+  }
+}

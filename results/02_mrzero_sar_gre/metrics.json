@@ -1,0 +1,21 @@
+{
+  "n": 24,
+  "iters": 800,
+  "runs": {
+    "a_no_SAR_penalty": {
+      "final_nrmse": 0.1702914535999298,
+      "final_rel_sar": 0.5263626575469971,
+      "max_fa_deg": 5.689903736114502
+    },
+    "b_RF_only_SAR_penalty": {
+      "final_nrmse": 0.09140349924564362,
+      "final_rel_sar": 0.5757678747177124,
+      "max_fa_deg": 4.912697792053223
+    },
+    "c_full_SAR_penalty": {
+      "final_nrmse": 0.1563473641872406,
+      "final_rel_sar": 0.3337474763393402,
+      "max_fa_deg": 4.710366725921631
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "spiral_design": {
+    "readout_ms": 2.6000000000000005,
+    "max_G_mT_per_m": 22.4217618609354,
+    "max_slew": 149.95365372816252,
+    "interleaves": 8
+  },
+  "recon_nrmse_vs_cartesian": {
+    "radial: adjoint, no DCF": 0.3816118836402893,
+    "radial: gridding, ramp DCF": 0.09480182826519012,
+    "radial: gridding, Pipe DCF": 0.08251814544200897,
+    "radial: exact NUDFT + Pipe DCF": 0.08246823400259018,
+    "radial: CG (10 it)": 0.11438512057065964,
+    "spiral: gridding, Pipe DCF": 0.11620299518108368,
+    "spiral: CG (10 it)": 0.15437497198581696,
+    "PROPELLER: gridding, Pipe DCF": 0.04160603508353233
+  },
+  "radial_imperfections": {
+    "gradient delay 3 us": {
+      "nrmse": 0.09917154908180237,
+      "max_k_deviation_cycles_per_fov": 0.2115916955017596
+    },
+    "eddy currents (2%, 0.4 ms)": {
+      "nrmse": 0.24872735142707825,
+      "max_k_deviation_cycles_per_fov": 0.5835791071330867
+    },
+    "delay + eddy": {
+      "nrmse": 0.3298942446708679,
+      "max_k_deviation_cycles_per_fov": 0.7935790100634321
+    }
+  },
+  "spiral_concomitant": {
+    "z0=0.0 m": {
+      "max_phase_rad": 0.0,
+      "nrmse_uncorrected": 0.11620299518108368
+    },
+    "z0=0.1 m": {
+      "max_phase_rad": 1.883845329284668,
+      "nrmse_uncorrected": 0.11653409153223038
+    },
+    "z0=0.2 m": {
+      "max_phase_rad": 7.535381317138672,
+      "nrmse_uncorrected": 0.2395283579826355
+    },
+    "z0=0.2 m corrected": {
+      "nrmse": 0.11620299518108368
+    }
+  }
+}

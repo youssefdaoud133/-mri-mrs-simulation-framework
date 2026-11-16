@@ -1,0 +1,14 @@
+{
+  "n": 32,
+  "iters": 500,
+  "lam_sar": 0.13,
+  "lam_sar_sparse": 0.005,
+  "brain_training": {
+    "final_nrmse": 0.09174183011054993,
+    "final_rel_sar": 0.2305394560098648
+  },
+  "sparse_training": {
+    "final_rel_sar": 0.10873699188232422,
+    "brain_eval_nrmse": 0.1265328973531723
+  }
+}

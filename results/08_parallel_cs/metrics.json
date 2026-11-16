@@ -1,0 +1,51 @@
+{
+  "n": 64,
+  "coils": 8,
+  "noise_sigma": 0.0008132968097925187,
+  "nrmse_in_head": {
+    "R2": {
+      "zero_filled": 0.08981135487556458,
+      "cg_sense": 0.015290473587810993,
+      "grappa_acs": 0.015140894800424576,
+      "sense_analytic": 0.015290476381778717,
+      "g_factor_mean_in_head": 1.0305876731872559,
+      "g_factor_max_in_head": 1.1601617336273193
+    },
+    "R3": {
+      "zero_filled": 0.25798994302749634,
+      "cg_sense": 0.03667454421520233,
+      "grappa_acs": 0.03525026515126228
+    },
+    "R4": {
+      "zero_filled": 0.3035551607608795,
+      "cg_sense": 0.11049848794937134,
+      "grappa_acs": 0.06696370244026184,
+      "sense_analytic": 0.10717932879924774,
+      "g_factor_mean_in_head": 4.590022087097168,
+      "g_factor_max_in_head": 16.455974578857422
+    },
+    "VD-random R3 (actual 3.05)": {
+      "zero_filled": 0.2440195530653,
+      "cg_sense": 0.11824392527341843,
+      "sense_cs": 0.08889845758676529
+    },
+    "VD-random R4 (actual 4.00)": {
+      "zero_filled": 0.28818485140800476,
+      "cg_sense": 0.13378503918647766,
+      "sense_cs": 0.11825712025165558
+    },
+    "VD-random R6 (actual 5.82)": {
+      "zero_filled": 0.3352592885494232,
+      "cg_sense": 0.18357594311237335,
+      "sense_cs": 0.19336074590682983
+    },
+    "fully_sampled_noisy_reference": {
+      "nrmse": 0.010432292707264423
+    },
+    "radial 24 spokes": {
+      "gridding": 0.15057730674743652,
+      "cg_sense": 0.07870901376008987,
+      "undersampling_vs_nyquist": 4.1887902047863905
+    }
+  }
+}
